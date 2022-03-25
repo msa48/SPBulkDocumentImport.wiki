@@ -5,7 +5,7 @@ What can it do?
 **[Features](Features)**
 
 How do I run it and what are my options?  
-**[Command-line options](Command-line options)**
+**[Command-line options](Command-line-options)**
 
 What's happening?  
 **[Logging](Logging)**
