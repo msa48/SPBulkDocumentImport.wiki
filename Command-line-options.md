@@ -1,5 +1,3 @@
-# Command-line options
-
 As you're starting the program from a DOS prompt:
 
 ```
